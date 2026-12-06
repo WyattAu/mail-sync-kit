@@ -1,0 +1,14 @@
+# mail-sync-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [mail-sync-kit](https://docs.rs/mail-sync-kit): v?, 
+
+## Docs
+
+- [mail-sync-kit site](https://mail-sync-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/mail-sync-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
