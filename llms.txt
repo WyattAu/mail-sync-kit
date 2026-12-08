@@ -1,10 +1,10 @@
 # mail-sync-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Protocol-agnostic mail sync engines: IMAP (QRESYNC/CONDSTORE/IDLE), JMAP, SMTP submission (XOAUTH2), outbox queue. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [mail-sync-kit](https://docs.rs/mail-sync-kit): v?, 
+- [mail-sync-kit](https://docs.rs/mail-sync-kit): v0.1.2, Protocol-agnostic mail sync engines: IMAP (QRESYNC/CONDSTORE/IDLE), JMAP, SMTP submission (XOAUTH2), outbox queue
 
 ## Docs
 
