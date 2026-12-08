@@ -12,3 +12,11 @@
 - [Source](https://github.com/WyattAu/mail-sync-kit)
 - [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
 - [Estate tools](https://tools.wyattau.com/)
+
+## Related estate sites
+
+- [axum-stack](https://axum-stack.wyattau.com/): same estate area, Axum server utilities (shutdown, CORS, health routes).
+- [breaker](https://breaker.wyattau.com/): same estate area, Circuit breaker.
+- [fetch-kit](https://fetch-kit.wyattau.com/): same estate area, HTTP client; supersedes resilient-fetch (still pinned for the migration round).
+- [idempotency-kit](https://idempotency-kit.wyattau.com/): same estate area, Idempotency keys; composed by ledger-kit + webhook suite.
+- [mailkit](https://mailkit.wyattau.com/): same estate area, MIME composition/sending.
